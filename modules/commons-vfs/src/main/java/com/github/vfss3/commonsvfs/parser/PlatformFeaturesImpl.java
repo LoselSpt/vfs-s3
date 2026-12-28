@@ -81,7 +81,7 @@ public class PlatformFeaturesImpl implements PlatformFeatures {
 
     @Override
     public String toString() {
-        return "PlatformFeaturesImpl{" + "defaultAllowForOwner="
+        return "PlatformFeaturesImpl{defaultAllowForOwner="
                 + defaultAllowForOwner + ", allowDenyForOwner="
                 + allowDenyForOwner + ", supportsServerSideEncryption="
                 + supportsServerSideEncryption + ", supportsAuthorizedGroup="

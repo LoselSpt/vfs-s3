@@ -18,7 +18,7 @@ import software.amazon.awssdk.auth.credentials.StaticCredentialsProvider;
 @SuiteDisplayName("LocalStack integration tests")
 @SuppressWarnings("NullAway")
 public class LocalStackSuite {
-    // testcontainers 1.19.8's LocalStackContainer wait strategy expects the older "Ready." log
+    // testcontainers 1.21.4's LocalStackContainer wait strategy expects the older "Ready." log
     // line, which LocalStack dropped in the 4.x / 2026.x stream. Stay on the latest 3.x
     // major.minor until testcontainers is bumped (same pin as modules/commons-vfs).
     private static final DockerImageName LOCALSTACK_IMAGE = DockerImageName.parse("localstack/localstack:3.8");

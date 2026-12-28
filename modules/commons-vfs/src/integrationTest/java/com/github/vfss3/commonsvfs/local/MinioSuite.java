@@ -23,7 +23,7 @@ import software.amazon.awssdk.auth.credentials.StaticCredentialsProvider;
 @SuppressWarnings("NullAway")
 public class MinioSuite {
     private static final DockerImageName MINIO_IMAGE =
-            DockerImageName.parse("minio/minio:RELEASE.2025-09-07T16-13-09Z");
+            DockerImageName.parse("coollabsio/minio:RELEASE.2025-10-15T17-29-55Z");
     private static final String ACCESS_KEY = "minioadmin";
     private static final String SECRET_KEY = "minioadmin";
     private static final int API_PORT = 9000;

@@ -225,7 +225,7 @@ public class S3FileName extends AbstractFileName {
 
     @Override
     public String toString() {
-        return "S3FileName{" + "endpoint='"
+        return "S3FileName{endpoint='"
                 + endpoint + '\'' + ", urlPrefix='"
                 + urlPrefix + '\'' + ", pathPrefix='"
                 + pathPrefix + '\'' + ", bucket='"
